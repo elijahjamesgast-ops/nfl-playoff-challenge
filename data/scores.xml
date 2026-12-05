@@ -1,4 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scores updated="not-yet-scored">
-  <score playerId="lamar-jackson" touchdowns="0" fieldGoals="0" adjustment="6" />
+<scores updated="2026-12-05T10:47:06+00:00">
+  <score playerId="lamar-jackson" touchdowns="0" fieldGoals="0" adjustment="-6" />
+  <score playerId="jake-bates" touchdowns="0" fieldGoals="2" />
+  <score playerId="sam-laporta" touchdowns="1" fieldGoals="0" />
+  <score playerId="jahmyr-gibbs" touchdowns="3" fieldGoals="0" />
+  <score playerId="dak-prescott" touchdowns="3" fieldGoals="0" />
+  <score playerId="jared-goff" touchdowns="1" fieldGoals="0" />
+  <score playerId="jake-elliott" touchdowns="0" fieldGoals="2" />
+  <score playerId="brandon-aubrey" touchdowns="0" fieldGoals="1" />
+  <score playerId="tyler-bass" touchdowns="0" fieldGoals="2" />
+  <score playerId="harrison-butker" touchdowns="0" fieldGoals="1" />
+  <score playerId="dk-metcalf" touchdowns="1" fieldGoals="0" />
+  <score playerId="chris-boswell" touchdowns="0" fieldGoals="2" />
+  <score playerId="bijan-robinson" touchdowns="1" fieldGoals="0" />
+  <score playerId="jonathan-taylor" touchdowns="2" fieldGoals="0" />
+  <score playerId="joe-burrow" touchdowns="2" fieldGoals="0" />
+  <score playerId="zay-flowers" touchdowns="1" fieldGoals="0" />
+  <score playerId="kaimi-fairbairn" touchdowns="0" fieldGoals="4" />
+  <score playerId="cj-stroud" touchdowns="2" fieldGoals="0" />
+  <score playerId="cameron-dicker" touchdowns="0" fieldGoals="1" />
+  <score playerId="george-kittle" touchdowns="1" fieldGoals="0" />
+  <score playerId="christian-mccaffrey" touchdowns="1" fieldGoals="0" />
+  <score playerId="trey-mcbride" touchdowns="1" fieldGoals="0" />
+  <score playerId="baker-mayfield" touchdowns="1" fieldGoals="0" />
+  <score playerId="justin-tucker" touchdowns="0" fieldGoals="3" />
+  <score playerId="kenneth-walker" touchdowns="1" fieldGoals="0" />
 </scores>
