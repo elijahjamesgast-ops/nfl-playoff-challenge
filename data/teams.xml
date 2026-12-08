@@ -9,6 +9,7 @@
     <pick position="WR" playerId="ja-marr-chase" />
     <pick position="TE" playerId="trey-mcbride" />
     <pick position="K" playerId="kaimi-fairbairn" />
+    <pick position="DST" playerId="dst-atl" />
   </team>
   <team id="d6886065-24dc-47a0-b97f-b909d6986ffc" name="Team Elih" owner="Elih">
     <pick position="QB" playerId="dak-prescott" />
@@ -19,6 +20,7 @@
     <pick position="WR" playerId="malik-nabers" />
     <pick position="TE" playerId="trey-mcbride" />
     <pick position="K" playerId="harrison-butker" />
+    <pick position="DST" playerId="dst-min" />
   </team>
   <team id="b2780626-650c-4d63-96f5-b50d595df863" name="TestKG" owner="KG">
     <pick position="QB" playerId="brock-purdy" />
@@ -29,6 +31,7 @@
     <pick position="WR" playerId="ceedee-lamb" />
     <pick position="TE" playerId="trey-mcbride" />
     <pick position="K" playerId="cameron-dicker" />
+    <pick position="DST" playerId="dst-pit" />
   </team>
   <team id="d80410b1-79d9-4d47-bce8-38fcb89d827a" name="Trace" owner="Trace">
     <pick position="QB" playerId="josh-allen" />
@@ -39,5 +42,6 @@
     <pick position="WR" playerId="davante-adams" />
     <pick position="TE" playerId="travis-kelce" />
     <pick position="K" playerId="kaimi-fairbairn" />
+    <pick position="DST" playerId="dst-nyg" />
   </team>
 </teams>

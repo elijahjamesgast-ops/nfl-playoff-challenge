@@ -1,6 +1,6 @@
 # NFL Playoff Challenge — GitHub Pages starter
 
-A free static website with a leaderboard, clickable team details, an eight-player roster builder, XML-backed team/player/score data, and optional public submission handling through Supabase + GitHub Actions.
+A free static website with a leaderboard, clickable team details, an nine-slot roster builder, XML-backed team/player/score data, and optional public submission handling through Supabase + GitHub Actions.
 
 ## Rules
 - QB ×1, RB ×2, WR ×3, TE ×1, K ×1
@@ -19,7 +19,7 @@ A free static website with a leaderboard, clickable team details, an eight-playe
 
 ## Owner edits (XML files)
 - `data/players.xml`: add/remove players and update their NFL team abbreviations. Player `id` must remain stable after submissions. A player with team `FA` cannot be selected.
-- `data/teams.xml`: edit, add, or remove teams directly in GitHub. Each `team` needs a unique `id`, `name`, `owner`, and exactly eight `pick` elements **in QB,RB,RB,WR,WR,WR,TE,K order**.
+- `data/teams.xml`: edit, add, or remove teams directly in GitHub. Each `team` needs a unique `id`, `name`, `owner`, and exactly nine `pick` elements **in QB,RB,RB,WR,WR,WR,TE,K,DST order**.
 - `data/scores.xml`: set **cumulative** TDs, field goals and `adjustment` (positive or negative). The leaderboard automatically recalculates from this XML.
 - `data/rules.xml`: rule values and slot definitions.
 
@@ -63,3 +63,5 @@ The example above awards 18 points (4 × 6 − 6). Use adjustment for scoring co
 Test mode is enabled in data/rules.xml. It counts regular-season games starting November 26, 2026, cumulatively, using individual daily ESPN scoreboard requests. Run `python scripts/sync_scores.py` locally or use Actions → Update NFL playoff scores → Run workflow. Scheduled updates run every two hours at minute 15 UTC. No new secrets are needed. Manual adjustments are preserved. Review unmatched player names in logs. ESPN is unofficial and unusual touchdown categories need verification.
 
 Before playoffs, change scoringMode="test" to scoringMode="playoffs" in data/rules.xml and reset scores.xml touchdowns, fieldGoals and any test adjustments to zero. The playoff mode rebuilds only postseason totals. Do not merely reset scores while test mode is enabled, because the next sync will restore test totals.
+
+D/ST update: existing Supabase installations must run `data/dst_migration.sql` once before accepting new submissions. D/ST touchdowns earn 6 and safeties earn 2; no other D/ST scoring. Existing XML rosters have been assigned an unused NFL team at random.

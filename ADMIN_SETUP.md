@@ -68,6 +68,8 @@ If push is rejected, stop and resolve the upstream changes using `git pull --reb
 - The admin interface queues XML changes in Supabase. GitHub Actions applies them during the next sync (scheduled every ~30 minutes, or run manually).
 - Existing XML team edits are not overwritten by the regular import of submissions. **Queued admin edits intentionally override an XML edit for the same team when processed.**
 - Manual score corrections use `adjustment` in `scores.xml` and replace the prior adjustment value. If you later build an automated stats importer, make it preserve this field.
-- The submission lock is enforced in Supabase, even if a visitor bypasses the browser interface. For a truly secure public launch, add server-side validation of positions, team uniqueness and eligible players to the submission endpoint as well; the current SQL only enforces eight picks, and the sync script rejects invalid rosters before publication.
+- The submission lock is enforced in Supabase, even if a visitor bypasses the browser interface. For a truly secure public launch, add server-side validation of positions, team uniqueness and eligible players to the submission endpoint as well; the current SQL only enforces nine picks, and the sync script rejects invalid rosters before publication.
 - GitHub Pages is static; the published leaderboard still refreshes when GitHub XML is deployed, not instantly after submitting.
 - Do not share your Supabase Auth password, JWT access token, service-role key, or database password.
+
+D/ST update: existing Supabase installations must run `data/dst_migration.sql` once before accepting new submissions. D/ST touchdowns earn 6 and safeties earn 2; no other D/ST scoring. Existing XML rosters have been assigned an unused NFL team at random.

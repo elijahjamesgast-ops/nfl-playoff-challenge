@@ -3,7 +3,7 @@ create table if not exists public.submissions (
  id uuid primary key default gen_random_uuid(),
  name text not null check (length(trim(name)) between 1 and 60),
  owner text not null check (length(trim(owner)) between 1 and 60),
- picks jsonb not null check (jsonb_typeof(picks) = 'array' and jsonb_array_length(picks) = 8),
+ picks jsonb not null check (jsonb_typeof(picks) = 'array' and jsonb_array_length(picks) = 9),
  created_at timestamptz not null default now()
 );
 alter table public.submissions enable row level security;

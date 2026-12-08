@@ -1,7 +1,7 @@
 """Merge submissions and admin commands into XML. Existing XML edits remain authoritative.
 Admin commands are applied exactly once via data/admin_applied.json.
 """
-import json, os, re, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import json, os, re, random, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]
 url=os.getenv('SUPABASE_URL','').rstrip('/')
@@ -31,6 +31,13 @@ def valid_picks(picks):
     selected=[players.get(pid) if isinstance(pid,str) else None for pid in picks]
     return all(p and p['position']==slots[i] and p['team']!='FA' for i,p in enumerate(selected)) and len({p['team'] for p in selected})==len(slots)
 
+def upgrade_picks(picks, ident):
+    if isinstance(picks,list) and len(picks)==len(slots)-1 and slots[-1]=='DST':
+        used={players.get(pid,{}).get('team') for pid in picks if isinstance(pid,str)}
+        choices=sorted(pid for pid,p in players.items() if p['position']=='DST' and p['team'] not in used)
+        if choices: return picks+[random.Random(ident).choice(choices)]
+    return picks
+
 def write_picks(node,picks):
     for child in list(node): node.remove(child)
     for pos,pid in zip(slots,picks):ET.SubElement(node,'pick',{'position':pos,'playerId':pid})
@@ -40,7 +47,7 @@ added=0
 for entry in fetch('submissions','id,name,owner,picks','created_at.asc'):
     ident=str(entry.get('id',''))
     if not re.fullmatch(r'[0-9a-fA-F-]{36}',ident) or ident in known: continue
-    picks=entry.get('picks',[])
+    picks=upgrade_picks(entry.get('picks',[]),ident)
     name=str(entry.get('name','')).strip();owner=str(entry.get('owner','')).strip()
     if not valid_picks(picks) or not (1<=len(name)<=60 and 1<=len(owner)<=60):continue
     node=ET.SubElement(root,'team',{'id':ident,'name':name,'owner':owner})
@@ -59,7 +66,7 @@ for command in fetch('admin_actions','id,action,payload','id.asc'):
         # Block re-import of the original submission permanently.
         known.add(tid)
     elif action=='edit_team':
-        picks=p.get('picks',[]);name=str(p.get('name','')).strip();owner=str(p.get('owner','')).strip()
+        picks=upgrade_picks(p.get('picks',[]),tid);name=str(p.get('name','')).strip();owner=str(p.get('owner','')).strip()
         if not valid_picks(picks) or not (1<=len(name)<=60 and 1<=len(owner)<=60):
             raise ValueError(f'Invalid admin edit action {ident}; fix the action before syncing')
         if node is None: raise ValueError(f'Team {tid} does not exist for edit action {ident}')

@@ -25,7 +25,7 @@ def normalize(name):
 
 
 def extract(data, by_name, by_id):
-    totals = defaultdict(lambda: [0, 0])
+    totals = defaultdict(lambda: [0, 0, 0])
     for team in data['boxscore']['players']:
         for category in team['statistics']:
             kind = category['name']
@@ -52,6 +52,28 @@ def extract(data, by_name, by_id):
                     totals[pid][slot] += count
                 else:
                     print('Unmatched scorer:', athlete['displayName'], athlete['id'])
+    # ESPN scoring plays are counted once, independently of individual box-score TDs.
+    aliases = {'WSH':'WAS','JAC':'JAX','LA':'LAR','OAK':'LV','SD':'LAC','STL':'LAR'}
+    for play in data.get('scoringPlays', []):
+        team = play.get('team', {})
+        code = team.get('abbreviation', '')
+        if not code:
+            for competitor in data.get('header', {}).get('competitions', [{}])[0].get('competitors', []):
+                if str(competitor.get('team', {}).get('id')) == str(team.get('id')):
+                    code = competitor['team'].get('abbreviation', '')
+                    break
+        pid = 'dst-' + aliases.get(code, code).lower()
+        kind = play.get('type', {}).get('text', '').lower()
+        text = (kind + ' ' + play.get('text', '')).lower()
+        value = play.get('scoreValue')
+        if value == 2 and 'safety' in text:
+            totals[pid][2] += 1
+        elif value == 6 and any(term in text for term in ('interception', 'fumble return', 'fumble recovery', 'kickoff return', 'kick return', 'punt return', 'blocked punt', 'blocked field goal', 'missed field goal return')):
+            # Offensive fumble recoveries are not D/ST scores.
+            if 'fumble' in text and 'return' not in text and 'defensive' not in text and 'defense' not in text:
+                continue
+            totals[pid][0] += 1
+    totals.pop('dst-', None)
     return totals
 
 
@@ -87,12 +109,13 @@ def main():
     by_name = {normalize(p.get('name')): p.get('id') for p in roster}
     by_id = {p.get('espnId'): p.get('id') for p in roster if p.get('espnId')}
     print(f'Scoring mode: {mode}; {start} through {end}')
-    totals = defaultdict(lambda: [0, 0])
+    totals = defaultdict(lambda: [0, 0, 0])
     for gid, game in games.items():
         print('Reading', game['name'], gid)
         for pid, counts in extract(fetch('summary', event=gid), by_name, by_id).items():
             totals[pid][0] += counts[0]
             totals[pid][1] += counts[1]
+            totals[pid][2] += counts[2]
     path = DATA / 'scores.xml'
     tree = ET.parse(path)
     root = tree.getroot()
@@ -101,9 +124,10 @@ def main():
         node = nodes.get(pid)
         if node is None:
             node = ET.SubElement(root, 'score', playerId=pid)
-        td, fg = totals[pid]
+        td, fg, safety = totals[pid]
         node.set('touchdowns', str(td))
         node.set('fieldGoals', str(fg))
+        node.set('safeties', str(safety))
     root.set('updated', datetime.now(timezone.utc).isoformat(timespec='seconds'))
     ET.indent(tree, space='  ')
     tree.write(path, encoding='utf-8', xml_declaration=True)

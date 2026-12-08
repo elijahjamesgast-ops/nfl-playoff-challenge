@@ -1,9 +1,94 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Starter list, not a verified January 2027 roster. Update team affiliations before launch. IDs must stay unique. -->
+<?xml version='1.0' encoding='utf-8'?>
 <players>
-<player id="josh-allen" name="Josh Allen" position="QB" team="BUF"/><player id="patrick-mahomes" name="Patrick Mahomes" position="QB" team="KC"/><player id="lamar-jackson" name="Lamar Jackson" position="QB" team="BAL"/><player id="jalen-hurts" name="Jalen Hurts" position="QB" team="PHI"/><player id="joe-burrow" name="Joe Burrow" position="QB" team="CIN"/><player id="jared-goff" name="Jared Goff" position="QB" team="DET"/><player id="jordan-love" name="Jordan Love" position="QB" team="GB"/><player id="baker-mayfield" name="Baker Mayfield" position="QB" team="TB"/><player id="cj-stroud" name="C.J. Stroud" position="QB" team="HOU"/><player id="jayden-daniels" name="Jayden Daniels" position="QB" team="WAS"/><player id="brock-purdy" name="Brock Purdy" position="QB" team="SF"/><player id="dak-prescott" name="Dak Prescott" position="QB" team="DAL"/>
-<player id="james-cook" name="James Cook" position="RB" team="BUF"/><player id="saquon-barkley" name="Saquon Barkley" position="RB" team="PHI"/><player id="derrick-henry" name="Derrick Henry" position="RB" team="BAL"/><player id="jahmyr-gibbs" name="Jahmyr Gibbs" position="RB" team="DET"/><player id="bijan-robinson" name="Bijan Robinson" position="RB" team="ATL"/><player id="christian-mccaffrey" name="Christian McCaffrey" position="RB" team="SF"/><player id="josh-jacobs" name="Josh Jacobs" position="RB" team="GB"/><player id="kyren-williams" name="Kyren Williams" position="RB" team="LAR"/><player id="breece-hall" name="Breece Hall" position="RB" team="NYJ"/><player id="jonathan-taylor" name="Jonathan Taylor" position="RB" team="IND"/><player id="de-von-achane" name="De'Von Achane" position="RB" team="MIA"/><player id="kenneth-walker" name="Kenneth Walker III" position="RB" team="SEA"/>
-<player id="ja-marr-chase" name="Ja'Marr Chase" position="WR" team="CIN"/><player id="justin-jefferson" name="Justin Jefferson" position="WR" team="MIN"/><player id="amon-ra-st-brown" name="Amon-Ra St. Brown" position="WR" team="DET"/><player id="ceedee-lamb" name="CeeDee Lamb" position="WR" team="DAL"/><player id="aj-brown" name="A.J. Brown" position="WR" team="PHI"/><player id="nico-collins" name="Nico Collins" position="WR" team="HOU"/><player id="puka-nacua" name="Puka Nacua" position="WR" team="LAR"/><player id="tyreek-hill" name="Tyreek Hill" position="WR" team="MIA"/><player id="dk-metcalf" name="DK Metcalf" position="WR" team="PIT"/><player id="terry-mclaurin" name="Terry McLaurin" position="WR" team="WAS"/><player id="malik-nabers" name="Malik Nabers" position="WR" team="NYG"/><player id="brian-thomas" name="Brian Thomas Jr." position="WR" team="JAX"/><player id="mike-evans" name="Mike Evans" position="WR" team="TB"/><player id="davante-adams" name="Davante Adams" position="WR" team="LAR"/><player id="garrett-wilson" name="Garrett Wilson" position="WR" team="NYJ"/><player id="zay-flowers" name="Zay Flowers" position="WR" team="BAL"/><player id="george-pickens" name="George Pickens" position="WR" team="DAL"/>
-<player id="travis-kelce" name="Travis Kelce" position="TE" team="KC"/><player id="brock-bowers" name="Brock Bowers" position="TE" team="LV"/><player id="george-kittle" name="George Kittle" position="TE" team="SF"/><player id="sam-laporta" name="Sam LaPorta" position="TE" team="DET"/><player id="trey-mcbride" name="Trey McBride" position="TE" team="ARI"/><player id="mark-andrews" name="Mark Andrews" position="TE" team="BAL"/><player id="tucker-kraft" name="Tucker Kraft" position="TE" team="GB"/><player id="dallas-goedert" name="Dallas Goedert" position="TE" team="PHI"/>
-<player id="harrison-butker" name="Harrison Butker" position="K" team="KC"/><player id="jake-elliott" name="Jake Elliott" position="K" team="PHI"/><player id="brandon-aubrey" name="Brandon Aubrey" position="K" team="DAL"/><player id="justin-tucker" name="Justin Tucker" position="K" team="FA"/><player id="kaimi-fairbairn" name="Ka'imi Fairbairn" position="K" team="HOU"/><player id="chris-boswell" name="Chris Boswell" position="K" team="PIT"/><player id="jake-bates" name="Jake Bates" position="K" team="DET"/><player id="cameron-dicker" name="Cameron Dicker" position="K" team="LAC"/><player id="will-reichard" name="Will Reichard" position="K" team="MIN"/><player id="tyler-bass" name="Tyler Bass" position="K" team="BUF"/>
+  <player id="josh-allen" name="Josh Allen" position="QB" team="BUF" />
+  <player id="patrick-mahomes" name="Patrick Mahomes" position="QB" team="KC" />
+  <player id="lamar-jackson" name="Lamar Jackson" position="QB" team="BAL" />
+  <player id="jalen-hurts" name="Jalen Hurts" position="QB" team="PHI" />
+  <player id="joe-burrow" name="Joe Burrow" position="QB" team="CIN" />
+  <player id="jared-goff" name="Jared Goff" position="QB" team="DET" />
+  <player id="jordan-love" name="Jordan Love" position="QB" team="GB" />
+  <player id="baker-mayfield" name="Baker Mayfield" position="QB" team="TB" />
+  <player id="cj-stroud" name="C.J. Stroud" position="QB" team="HOU" />
+  <player id="jayden-daniels" name="Jayden Daniels" position="QB" team="WAS" />
+  <player id="brock-purdy" name="Brock Purdy" position="QB" team="SF" />
+  <player id="dak-prescott" name="Dak Prescott" position="QB" team="DAL" />
+  <player id="james-cook" name="James Cook" position="RB" team="BUF" />
+  <player id="saquon-barkley" name="Saquon Barkley" position="RB" team="PHI" />
+  <player id="derrick-henry" name="Derrick Henry" position="RB" team="BAL" />
+  <player id="jahmyr-gibbs" name="Jahmyr Gibbs" position="RB" team="DET" />
+  <player id="bijan-robinson" name="Bijan Robinson" position="RB" team="ATL" />
+  <player id="christian-mccaffrey" name="Christian McCaffrey" position="RB" team="SF" />
+  <player id="josh-jacobs" name="Josh Jacobs" position="RB" team="GB" />
+  <player id="kyren-williams" name="Kyren Williams" position="RB" team="LAR" />
+  <player id="breece-hall" name="Breece Hall" position="RB" team="NYJ" />
+  <player id="jonathan-taylor" name="Jonathan Taylor" position="RB" team="IND" />
+  <player id="de-von-achane" name="De'Von Achane" position="RB" team="MIA" />
+  <player id="kenneth-walker" name="Kenneth Walker III" position="RB" team="SEA" />
+  <player id="ja-marr-chase" name="Ja'Marr Chase" position="WR" team="CIN" />
+  <player id="justin-jefferson" name="Justin Jefferson" position="WR" team="MIN" />
+  <player id="amon-ra-st-brown" name="Amon-Ra St. Brown" position="WR" team="DET" />
+  <player id="ceedee-lamb" name="CeeDee Lamb" position="WR" team="DAL" />
+  <player id="aj-brown" name="A.J. Brown" position="WR" team="PHI" />
+  <player id="nico-collins" name="Nico Collins" position="WR" team="HOU" />
+  <player id="puka-nacua" name="Puka Nacua" position="WR" team="LAR" />
+  <player id="tyreek-hill" name="Tyreek Hill" position="WR" team="MIA" />
+  <player id="dk-metcalf" name="DK Metcalf" position="WR" team="PIT" />
+  <player id="terry-mclaurin" name="Terry McLaurin" position="WR" team="WAS" />
+  <player id="malik-nabers" name="Malik Nabers" position="WR" team="NYG" />
+  <player id="brian-thomas" name="Brian Thomas Jr." position="WR" team="JAX" />
+  <player id="mike-evans" name="Mike Evans" position="WR" team="TB" />
+  <player id="davante-adams" name="Davante Adams" position="WR" team="LAR" />
+  <player id="garrett-wilson" name="Garrett Wilson" position="WR" team="NYJ" />
+  <player id="zay-flowers" name="Zay Flowers" position="WR" team="BAL" />
+  <player id="george-pickens" name="George Pickens" position="WR" team="DAL" />
+  <player id="travis-kelce" name="Travis Kelce" position="TE" team="KC" />
+  <player id="brock-bowers" name="Brock Bowers" position="TE" team="LV" />
+  <player id="george-kittle" name="George Kittle" position="TE" team="SF" />
+  <player id="sam-laporta" name="Sam LaPorta" position="TE" team="DET" />
+  <player id="trey-mcbride" name="Trey McBride" position="TE" team="ARI" />
+  <player id="mark-andrews" name="Mark Andrews" position="TE" team="BAL" />
+  <player id="tucker-kraft" name="Tucker Kraft" position="TE" team="GB" />
+  <player id="dallas-goedert" name="Dallas Goedert" position="TE" team="PHI" />
+  <player id="harrison-butker" name="Harrison Butker" position="K" team="KC" />
+  <player id="jake-elliott" name="Jake Elliott" position="K" team="PHI" />
+  <player id="brandon-aubrey" name="Brandon Aubrey" position="K" team="DAL" />
+  <player id="justin-tucker" name="Justin Tucker" position="K" team="FA" />
+  <player id="kaimi-fairbairn" name="Ka'imi Fairbairn" position="K" team="HOU" />
+  <player id="chris-boswell" name="Chris Boswell" position="K" team="PIT" />
+  <player id="jake-bates" name="Jake Bates" position="K" team="DET" />
+  <player id="cameron-dicker" name="Cameron Dicker" position="K" team="LAC" />
+  <player id="will-reichard" name="Will Reichard" position="K" team="MIN" />
+  <player id="tyler-bass" name="Tyler Bass" position="K" team="BUF" />
+  <player id="dst-ari" name="Cardinals D/ST" position="DST" team="ARI" />
+  <player id="dst-atl" name="Falcons D/ST" position="DST" team="ATL" />
+  <player id="dst-bal" name="Ravens D/ST" position="DST" team="BAL" />
+  <player id="dst-buf" name="Bills D/ST" position="DST" team="BUF" />
+  <player id="dst-car" name="Panthers D/ST" position="DST" team="CAR" />
+  <player id="dst-chi" name="Bears D/ST" position="DST" team="CHI" />
+  <player id="dst-cin" name="Bengals D/ST" position="DST" team="CIN" />
+  <player id="dst-cle" name="Browns D/ST" position="DST" team="CLE" />
+  <player id="dst-dal" name="Cowboys D/ST" position="DST" team="DAL" />
+  <player id="dst-den" name="Broncos D/ST" position="DST" team="DEN" />
+  <player id="dst-det" name="Lions D/ST" position="DST" team="DET" />
+  <player id="dst-gb" name="Packers D/ST" position="DST" team="GB" />
+  <player id="dst-hou" name="Texans D/ST" position="DST" team="HOU" />
+  <player id="dst-ind" name="Colts D/ST" position="DST" team="IND" />
+  <player id="dst-jax" name="Jaguars D/ST" position="DST" team="JAX" />
+  <player id="dst-kc" name="Chiefs D/ST" position="DST" team="KC" />
+  <player id="dst-lv" name="Raiders D/ST" position="DST" team="LV" />
+  <player id="dst-lac" name="Chargers D/ST" position="DST" team="LAC" />
+  <player id="dst-lar" name="Rams D/ST" position="DST" team="LAR" />
+  <player id="dst-mia" name="Dolphins D/ST" position="DST" team="MIA" />
+  <player id="dst-min" name="Vikings D/ST" position="DST" team="MIN" />
+  <player id="dst-ne" name="Patriots D/ST" position="DST" team="NE" />
+  <player id="dst-no" name="Saints D/ST" position="DST" team="NO" />
+  <player id="dst-nyg" name="Giants D/ST" position="DST" team="NYG" />
+  <player id="dst-nyj" name="Jets D/ST" position="DST" team="NYJ" />
+  <player id="dst-phi" name="Eagles D/ST" position="DST" team="PHI" />
+  <player id="dst-pit" name="Steelers D/ST" position="DST" team="PIT" />
+  <player id="dst-sea" name="Seahawks D/ST" position="DST" team="SEA" />
+  <player id="dst-sf" name="49ers D/ST" position="DST" team="SF" />
+  <player id="dst-tb" name="Buccaneers D/ST" position="DST" team="TB" />
+  <player id="dst-ten" name="Titans D/ST" position="DST" team="TEN" />
+  <player id="dst-was" name="Commanders D/ST" position="DST" team="WAS" />
 </players>

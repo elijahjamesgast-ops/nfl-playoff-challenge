@@ -42,7 +42,7 @@ begin
   return jsonb_build_object('ok',true);
  elsif p_action in ('edit_team','delete_team','score_override') then
   if p_action in ('edit_team','delete_team') and coalesce(length(p_payload->>'id'),0)=0 then raise exception 'Missing team ID'; end if;
-  if p_action='edit_team' and (length(trim(coalesce(p_payload->>'name',''))) not between 1 and 60 or length(trim(coalesce(p_payload->>'owner',''))) not between 1 and 60 or jsonb_typeof(p_payload->'picks') is distinct from 'array' or jsonb_array_length(p_payload->'picks')<>8) then raise exception 'Invalid team edit'; end if;
+  if p_action='edit_team' and (length(trim(coalesce(p_payload->>'name',''))) not between 1 and 60 or length(trim(coalesce(p_payload->>'owner',''))) not between 1 and 60 or jsonb_typeof(p_payload->'picks') is distinct from 'array' or jsonb_array_length(p_payload->'picks')<>9) then raise exception 'Invalid team edit'; end if;
   if p_action='score_override' and (coalesce(length(p_payload->>'playerId'),0)=0 or jsonb_typeof(p_payload->'adjustment') is distinct from 'number' or abs((p_payload->>'adjustment')::numeric)>100000) then raise exception 'Invalid score correction'; end if;
   insert into public.admin_actions(action,payload) values(p_action,p_payload) returning id into v_id;
   return jsonb_build_object('ok',true,'queued_id',v_id);
