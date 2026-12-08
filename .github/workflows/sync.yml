@@ -1,30 +1,38 @@
 name: Publish submissions to XML
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '*/30 * * * *'
+
 permissions:
   contents: write
+
 concurrency:
   group: xml-sync
   cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    
     steps:
       - uses: actions/checkout@v4
-      with:
-        ref: main
-        fetch-depth: 0
-        persist-credentials: true
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+        
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          
       - name: Sync submissions and admin commands
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: python scripts/sync_submissions.py
+        
       - name: Commit XML updates
         run: |
           git config user.name "github-actions[bot]"
