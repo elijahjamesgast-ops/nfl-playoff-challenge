@@ -11,17 +11,6 @@
     <pick position="K" playerId="kaimi-fairbairn" />
     <pick position="DST" playerId="dst-atl" />
   </team>
-  <team id="d6886065-24dc-47a0-b97f-b909d6986ffc" name="Team Elih" owner="Elih">
-    <pick position="QB" playerId="dak-prescott" />
-    <pick position="RB" playerId="jahmyr-gibbs" />
-    <pick position="RB" playerId="derrick-henry" />
-    <pick position="WR" playerId="puka-nacua" />
-    <pick position="WR" playerId="nico-collins" />
-    <pick position="WR" playerId="malik-nabers" />
-    <pick position="TE" playerId="trey-mcbride" />
-    <pick position="K" playerId="harrison-butker" />
-    <pick position="DST" playerId="dst-min" />
-  </team>
   <team id="b2780626-650c-4d63-96f5-b50d595df863" name="TestKG" owner="KG">
     <pick position="QB" playerId="brock-purdy" />
     <pick position="RB" playerId="kenneth-walker" />
