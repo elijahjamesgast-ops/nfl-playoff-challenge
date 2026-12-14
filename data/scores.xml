@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scores updated="2026-12-13T23:50:45+00:00">
+<scores updated="2026-12-14T14:14:49+00:00">
   <score playerId="lamar-jackson" touchdowns="0" fieldGoals="0" adjustment="-6" safeties="0" />
   <score playerId="jake-bates" touchdowns="0" fieldGoals="5" safeties="0" />
   <score playerId="sam-laporta" touchdowns="1" fieldGoals="0" safeties="0" />
@@ -27,14 +27,15 @@
   <score playerId="kenneth-walker" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="will-reichard" touchdowns="0" fieldGoals="4" safeties="0" />
   <score playerId="brock-purdy" touchdowns="6" fieldGoals="0" safeties="0" />
-  <score playerId="josh-allen" touchdowns="2" fieldGoals="0" safeties="0" />
+  <score playerId="josh-allen" touchdowns="7" fieldGoals="0" safeties="0" />
   <score playerId="justin-jefferson" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="saquon-barkley" touchdowns="2" fieldGoals="0" safeties="0" />
-  <score playerId="jordan-love" touchdowns="3" fieldGoals="0" safeties="0" />
+  <score playerId="jordan-love" touchdowns="7" fieldGoals="0" safeties="0" />
   <score playerId="ceedee-lamb" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="derrick-henry" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="travis-kelce" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="amon-ra-st-brown" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="jayden-daniels" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="patrick-mahomes" touchdowns="2" fieldGoals="0" safeties="0" />
+  <score playerId="josh-jacobs" touchdowns="1" fieldGoals="0" safeties="0" />
 </scores>
