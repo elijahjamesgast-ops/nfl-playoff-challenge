@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scores updated="2026-12-20T18:28:26+00:00">
+<scores updated="2026-12-20T23:37:24+00:00">
   <score playerId="lamar-jackson" touchdowns="0" fieldGoals="0" adjustment="-6" safeties="0" />
   <score playerId="jake-bates" touchdowns="0" fieldGoals="5" safeties="0" />
   <score playerId="sam-laporta" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="jahmyr-gibbs" touchdowns="4" fieldGoals="0" safeties="0" />
-  <score playerId="dak-prescott" touchdowns="4" fieldGoals="0" safeties="0" />
+  <score playerId="dak-prescott" touchdowns="6" fieldGoals="0" safeties="0" />
   <score playerId="jared-goff" touchdowns="5" fieldGoals="0" safeties="0" />
   <score playerId="jake-elliott" touchdowns="0" fieldGoals="4" safeties="0" />
   <score playerId="brandon-aubrey" touchdowns="0" fieldGoals="2" safeties="0" />
@@ -14,10 +14,10 @@
   <score playerId="chris-boswell" touchdowns="0" fieldGoals="7" safeties="0" />
   <score playerId="bijan-robinson" touchdowns="2" fieldGoals="0" safeties="0" />
   <score playerId="jonathan-taylor" touchdowns="3" fieldGoals="0" safeties="0" />
-  <score playerId="joe-burrow" touchdowns="4" fieldGoals="0" safeties="0" />
+  <score playerId="joe-burrow" touchdowns="5" fieldGoals="0" safeties="0" />
   <score playerId="zay-flowers" touchdowns="2" fieldGoals="0" safeties="0" />
-  <score playerId="kaimi-fairbairn" touchdowns="0" fieldGoals="9" safeties="0" />
-  <score playerId="cj-stroud" touchdowns="4" fieldGoals="0" safeties="0" />
+  <score playerId="kaimi-fairbairn" touchdowns="0" fieldGoals="10" safeties="0" />
+  <score playerId="cj-stroud" touchdowns="5" fieldGoals="0" safeties="0" />
   <score playerId="cameron-dicker" touchdowns="0" fieldGoals="5" safeties="0" />
   <score playerId="george-kittle" touchdowns="4" fieldGoals="0" safeties="0" />
   <score playerId="christian-mccaffrey" touchdowns="3" fieldGoals="0" safeties="0" />
@@ -30,12 +30,16 @@
   <score playerId="josh-allen" touchdowns="11" fieldGoals="0" safeties="0" />
   <score playerId="justin-jefferson" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="saquon-barkley" touchdowns="2" fieldGoals="0" safeties="0" />
-  <score playerId="jordan-love" touchdowns="7" fieldGoals="0" safeties="0" />
+  <score playerId="jordan-love" touchdowns="10" fieldGoals="0" safeties="0" />
   <score playerId="ceedee-lamb" touchdowns="1" fieldGoals="0" safeties="0" />
-  <score playerId="derrick-henry" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="derrick-henry" touchdowns="2" fieldGoals="0" safeties="0" />
   <score playerId="travis-kelce" touchdowns="1" fieldGoals="0" safeties="0" />
   <score playerId="amon-ra-st-brown" touchdowns="1" fieldGoals="0" safeties="0" />
-  <score playerId="jayden-daniels" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="jayden-daniels" touchdowns="3" fieldGoals="0" safeties="0" />
   <score playerId="patrick-mahomes" touchdowns="2" fieldGoals="0" safeties="0" />
-  <score playerId="josh-jacobs" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="josh-jacobs" touchdowns="2" fieldGoals="0" safeties="0" />
+  <score playerId="garrett-wilson" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="ja-marr-chase" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="kyren-williams" touchdowns="1" fieldGoals="0" safeties="0" />
+  <score playerId="malik-nabers" touchdowns="1" fieldGoals="0" safeties="0" />
 </scores>
